@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "Update 30",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update30.apk",
-  "sha256": "fe038e003ecdd6deb218d748fdf5d21cc45824add7b42317c8b33da26b95337a",
-  "notes": "Egypt Cup is now always in Sports with real LiveScore fixtures."
+  "versionCode": 112,
+  "versionName": "Update 31",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update31.apk",
+  "sha256": "c15a4c9bb9901040dadf305b18449ebab0f6c90ee5cf8c440fc8cbd98cdc31d8",
+  "notes": "Egypt Cup now follows the calendar: each day shows only that day's Egypt Cup matches."
 }
