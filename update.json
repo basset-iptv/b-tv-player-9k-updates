@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "Update 32",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update32.apk",
-  "sha256": "88212f59ca7e531920f87e00c455d2e02c0b4a0ea223fb637285af23866491aa",
-  "notes": "Channels page: narrower channel list, mini player no longer overlaps the lists."
+  "versionCode": 114,
+  "versionName": "Update 33",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update33.apk",
+  "sha256": "db5df555602ca905406c42eb49540a2c5fad8c9fff7b0609d6eed13ced002b0a",
+  "notes": "New Ubuntu theme in Settings > Theme: dark aubergine with Ubuntu orange, applies right away and is saved."
 }
