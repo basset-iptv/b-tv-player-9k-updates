@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "Update 31",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update31.apk",
-  "sha256": "c15a4c9bb9901040dadf305b18449ebab0f6c90ee5cf8c440fc8cbd98cdc31d8",
-  "notes": "Egypt Cup now follows the calendar: each day shows only that day's Egypt Cup matches."
+  "versionCode": 113,
+  "versionName": "Update 32",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update32.apk",
+  "sha256": "88212f59ca7e531920f87e00c455d2e02c0b4a0ea223fb637285af23866491aa",
+  "notes": "Channels page: narrower channel list, mini player no longer overlaps the lists."
 }
