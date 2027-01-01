@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "Update 36",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update36.apk",
-  "sha256": "72312d14d3e264ece24540437f9e3840cb303782892408c0433d8e266e72478b",
-  "notes": "Voice search popup and listening dialog now match the app theme (changes with each theme, incl. Ubuntu), same size. Modern vector mic icon in theme style instead of the plain mic emoji."
+  "versionCode": 118,
+  "versionName": "Update 37",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update37.apk",
+  "sha256": "f0c40bb2354032202fc070fdc009b5e7a7086fe18e7c9ee310f108eac3a22686",
+  "notes": "Live TV channel list moved close to the mini player with a small clear gap, no overlap; player size and place unchanged, Recently Watched stays in place."
 }
