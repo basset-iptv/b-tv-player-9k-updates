@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "Update 42",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update42.apk",
-  "sha256": "c3373166e9bca7349648fa2e7c6dfc8d63937f9e9b3af46f6f14a7e4a072754f",
-  "notes": "Performance: app no longer debuggable (faster everywhere), startup no longer downloads the whole subscription at once when saved channels exist, background checks start later and poll less during playback, images load with more threads."
+  "versionCode": 124,
+  "versionName": "Update 43",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update43.apk",
+  "sha256": "0195ddd810c90c44f0d52a0054f40f4a29d88c3125a0828e52dd1ece8c303efd",
+  "notes": "Playlist/EPG filtering inside the app: duplicate channels (same kind + same stream URL) removed, hide unwanted categories from Settings > Account > Hide categories (per subscription, on device only), Remove duplicates toggle, and the program guide (EPG) is kept only for channels that exist in your filtered playlist. Lists load faster; nothing is sent anywhere by the filter."
 }
