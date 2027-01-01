@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "Update 33",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update33.apk",
-  "sha256": "db5df555602ca905406c42eb49540a2c5fad8c9fff7b0609d6eed13ced002b0a",
-  "notes": "New Ubuntu theme in Settings > Theme: dark aubergine with Ubuntu orange, applies right away and is saved."
+  "versionCode": 116,
+  "versionName": "Update 35",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update35.apk",
+  "sha256": "233d0d2be44f1bac7c876c895d063a525d111034d4ea5c1aa5e368b9098c1cfe",
+  "notes": "YouTube QR login: press QR Sign in in the YouTube section, scan the QR with your phone (or open youtube.com/activate and type the code), approve once. Subscriptions and History appear after login."
 }
