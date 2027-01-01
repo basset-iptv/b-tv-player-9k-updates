@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "Update 39",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update39.apk",
-  "sha256": "585683ade4393c1d402e18406fc84cb0839deec939694738f796b025cfb28d5e",
-  "notes": "Clear cache is now the first row in Settings > System with a bilingual label and cache size; settings categories fit on screen including System. Clears app cache only, subscription and settings untouched."
+  "versionCode": 121,
+  "versionName": "Update 40",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update40.apk",
+  "sha256": "9d7080e9b42688d02e1849a4f241c288e0bd9639801840d42c723c60f99840fe",
+  "notes": "YouTube tabs keep loading up to about 100 videos; YouTube and Live players buffer more and start faster, Live reconnect capped at 5; Recently Watched hidden on home, only in Live."
 }
