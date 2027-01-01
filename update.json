@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "Update 40",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update40.apk",
-  "sha256": "9d7080e9b42688d02e1849a4f241c288e0bd9639801840d42c723c60f99840fe",
-  "notes": "YouTube tabs keep loading up to about 100 videos; YouTube and Live players buffer more and start faster, Live reconnect capped at 5; Recently Watched hidden on home, only in Live."
+  "versionCode": 122,
+  "versionName": "Update 41",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update41.apk",
+  "sha256": "26a32066e9be95eb0538dbfcb65637da769d4a95eb8aa6b20579921b8a3c8789",
+  "notes": "Recently Watched now forced hidden on home and shown only in Live; YouTube tabs keep paging toward 100 videos; Live and YouTube players buffer 45-90s and start faster."
 }
