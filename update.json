@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "Update 38",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update38.apk",
-  "sha256": "28ce4ded123373c89e9a2b9f5d3c03fff2f1ef874fb6cd774afc7f5bf8e06d66",
-  "notes": "Recently Watched moved under the mini player with a small tag and logo cards; Settings > System > Clear cache clears app cache only, subscription and settings untouched."
+  "versionCode": 120,
+  "versionName": "Update 39",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update39.apk",
+  "sha256": "585683ade4393c1d402e18406fc84cb0839deec939694738f796b025cfb28d5e",
+  "notes": "Clear cache is now the first row in Settings > System with a bilingual label and cache size; settings categories fit on screen including System. Clears app cache only, subscription and settings untouched."
 }
