@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "Update 68",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update68.apk",
-  "sha256": "721362baba8a548ce7423164b2a119ecc5ed717c77913ab9c09b9b8a47ec2552",
-  "notes": "Real player replacement for live: libVLC engine instead of ExoPlayer for live/full-screen (4s network caching, HW decode), switchable in Settings > Playback > Live player engine, auto-fallback to Standard if VLC fails. APK is larger (~52MB) due to bundled VLC native libraries."
+  "versionCode": 150,
+  "versionName": "Update 69",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update69.apk",
+  "sha256": "a62adb069204a0331a4cff2dbc02891dd4aded76a352e38dea0f15d824d6a2e7",
+  "notes": "Back to Standard (ExoPlayer) as the live default with OpenTV-style settings: buffer min15/max60s start2.5s rebuffer5s, HTTP read timeout 30s, learned live offset per HLS channel (target only, starts 30s behind live, +5s per stall up to 60s). VLC still switchable in Settings > Playback > Live player engine."
 }
