@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "Update 65",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update65.apk",
-  "sha256": "4ec09426fe2c374a74ad62e8b844c8c032021829dd6838f4161418365bd84466",
-  "notes": "Live buffering fix: bigger rebuffer cushion, stall watchdog reconnect, TS fallback later"
+  "versionCode": 147,
+  "versionName": "Update 66",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update66.apk",
+  "sha256": "ec538d45a472e255f2269758c4eb10d816da99edd18fcc8cd60c7e5e5fe49338",
+  "notes": "Live cutting deeper fix: 35s live cushion, deeper buffer, longer read timeout, error recovery"
 }
