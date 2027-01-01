@@ -1,7 +1,7 @@
 {
-  "versionCode": 118,
-  "versionName": "Update 37",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update37.apk",
-  "sha256": "f0c40bb2354032202fc070fdc009b5e7a7086fe18e7c9ee310f108eac3a22686",
-  "notes": "Live TV channel list moved close to the mini player with a small clear gap, no overlap; player size and place unchanged, Recently Watched stays in place."
+  "versionCode": 119,
+  "versionName": "Update 38",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update38.apk",
+  "sha256": "28ce4ded123373c89e9a2b9f5d3c03fff2f1ef874fb6cd774afc7f5bf8e06d66",
+  "notes": "Recently Watched moved under the mini player with a small tag and logo cards; Settings > System > Clear cache clears app cache only, subscription and settings untouched."
 }
