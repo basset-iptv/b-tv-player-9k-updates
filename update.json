@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "Update 41",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update41.apk",
-  "sha256": "26a32066e9be95eb0538dbfcb65637da769d4a95eb8aa6b20579921b8a3c8789",
-  "notes": "Recently Watched now forced hidden on home and shown only in Live; YouTube tabs keep paging toward 100 videos; Live and YouTube players buffer 45-90s and start faster."
+  "versionCode": 123,
+  "versionName": "Update 42",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update42.apk",
+  "sha256": "c3373166e9bca7349648fa2e7c6dfc8d63937f9e9b3af46f6f14a7e4a072754f",
+  "notes": "Performance: app no longer debuggable (faster everywhere), startup no longer downloads the whole subscription at once when saved channels exist, background checks start later and poll less during playback, images load with more threads."
 }
