@@ -1,1 +1,7 @@
-{"apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update64.apk", "notes": "OpenSubtitles v3 is now the main online subtitle source (no API key needed); the existing OpenSubtitles account sign-in stays in Playback settings, with an optional API key row for the fallback source.", "sha256": "0d168bbc73babbb9345a81d22655555037696722969c1423cddfdd508a5c204b", "versionCode": 145, "versionName": "Update 64"}
+{
+  "versionCode": 146,
+  "versionName": "Update 65",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update65.apk",
+  "sha256": "4ec09426fe2c374a74ad62e8b844c8c032021829dd6838f4161418365bd84466",
+  "notes": "Live buffering fix: bigger rebuffer cushion, stall watchdog reconnect, TS fallback later"
+}
