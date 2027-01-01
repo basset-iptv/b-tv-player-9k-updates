@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "Update 35",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update35.apk",
-  "sha256": "233d0d2be44f1bac7c876c895d063a525d111034d4ea5c1aa5e368b9098c1cfe",
-  "notes": "YouTube QR login: press QR Sign in in the YouTube section, scan the QR with your phone (or open youtube.com/activate and type the code), approve once. Subscriptions and History appear after login."
+  "versionCode": 117,
+  "versionName": "Update 36",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update36.apk",
+  "sha256": "72312d14d3e264ece24540437f9e3840cb303782892408c0433d8e266e72478b",
+  "notes": "Voice search popup and listening dialog now match the app theme (changes with each theme, incl. Ubuntu), same size. Modern vector mic icon in theme style instead of the plain mic emoji."
 }
