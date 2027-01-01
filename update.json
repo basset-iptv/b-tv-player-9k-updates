@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "Update 66",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update66.apk",
-  "sha256": "ec538d45a472e255f2269758c4eb10d816da99edd18fcc8cd60c7e5e5fe49338",
-  "notes": "Live cutting deeper fix: 35s live cushion, deeper buffer, longer read timeout, error recovery"
+  "versionCode": 148,
+  "versionName": "Update 67",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update67.apk",
+  "sha256": "68b8f4a1d826dbda0b6702cbb7301ff76601fa8753c853297ca85febfbde5bbc",
+  "notes": "Live freeze fix: removed 35s live offset that sat behind the HLS window, sane buffer, faster stall recovery"
 }
