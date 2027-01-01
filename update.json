@@ -1,7 +1,1 @@
-{
-  "versionCode": 124,
-  "versionName": "Update 43",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update43.apk",
-  "sha256": "0195ddd810c90c44f0d52a0054f40f4a29d88c3125a0828e52dd1ece8c303efd",
-  "notes": "Playlist/EPG filtering inside the app: duplicate channels (same kind + same stream URL) removed, hide unwanted categories from Settings > Account > Hide categories (per subscription, on device only), Remove duplicates toggle, and the program guide (EPG) is kept only for channels that exist in your filtered playlist. Lists load faster; nothing is sent anywhere by the filter."
-}
+{"apkUrl":"https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update44.apk","notes":"Hide categories and Remove duplicates are now at the top of the Settings main list (the first list Settings opens on), instead of buried inside a category. Open Settings and they are the first two rows.","sha256":"406319d04b5a9390ede4c35c0f2bf4c0333fa459df863f038b66c3d7ae6fbf96","versionCode":125,"versionName":"Update 44"}
