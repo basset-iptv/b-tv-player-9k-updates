@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "Update 75",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update75.apk",
-  "sha256": "a3fce8b5d9bf7828b9a976777cee627606ab57109791bf85277698b6ad3cc54c",
-  "notes": "Live banner now matches the side Options menu colours: Classic panel colour with orange accent, or the active theme gradient and accent. Same full-width slim strip."
+  "versionCode": 157,
+  "versionName": "Update 76",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update76.apk",
+  "sha256": "1af1cc37c36a061f2ef4600bf3c86a8a7d5917771a21d744612537da37bd9b8b",
+  "notes": "Categories/channels navigation smooth and stable: exiting fullscreen returns to the last channel in the list it was opened from (its category, or Favorites when opened from Favorites, with fullscreen zap staying inside Favorites); Favorites shows only favorites. Less heaviness (EPG name cache, longer category debounce, recents not rebuilt every time), tighter gaps."
 }
