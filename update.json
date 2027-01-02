@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "Update 74",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update74.apk",
-  "sha256": "b48a27393a3d449b919d81aa154bfb9436f9586193c036a916453a3004b48579",
-  "notes": "Live banner is now a full-width slim bottom strip like the reference photo. Startup ANR fix: logo/EPG enrichment for large playlists moved off the UI thread to a low-priority background thread."
+  "versionCode": 156,
+  "versionName": "Update 75",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update75.apk",
+  "sha256": "a3fce8b5d9bf7828b9a976777cee627606ab57109791bf85277698b6ad3cc54c",
+  "notes": "Live banner now matches the side Options menu colours: Classic panel colour with orange accent, or the active theme gradient and accent. Same full-width slim strip."
 }
