@@ -1,7 +1,7 @@
 {
-  "versionCode": 157,
-  "versionName": "Update 76",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update76.apk",
-  "sha256": "1af1cc37c36a061f2ef4600bf3c86a8a7d5917771a21d744612537da37bd9b8b",
-  "notes": "Categories/channels navigation smooth and stable: exiting fullscreen returns to the last channel in the list it was opened from (its category, or Favorites when opened from Favorites, with fullscreen zap staying inside Favorites); Favorites shows only favorites. Less heaviness (EPG name cache, longer category debounce, recents not rebuilt every time), tighter gaps."
+  "versionCode": 158,
+  "versionName": "Update 77",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update77.apk",
+  "sha256": "4f8edc8db129778ec48e66d0cbe0009fa0ec3435c6f193c75de9a0bd396af210",
+  "notes": "Full themes: every theme now has its own icons, shapes, focus/navigation and display - Classic unchanged, Apple tvOS squircle glass + clock pill, Windows 11 acrylic squares + taskbar, Android TV Material You tonal circles, Ubuntu Yaru aubergine/orange tiles, dock bar and top panel. Also fixes the Live list not showing categories/channels (only the playing channel): the list recovers and re-applies the playing category automatically."
 }
