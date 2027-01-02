@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "Update 70",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update70.apk",
-  "sha256": "f8b4b2dd9561649e8f98f43115301af5a4ab878903568ab7610cfd86329fdaf0",
-  "notes": "Live channel banner like the reference photo: wide glass pill along the bottom with circular channel logo, channel name, clock/date, EPG Now/Next with progress, and a Bitrate block (Video Mb/s, Audio Kb/s) with a circular total gauge. Clock and bitrate update every second while the banner is shown."
+  "versionCode": 152,
+  "versionName": "Update 71",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update71.apk",
+  "sha256": "aaf13ddc8d6b6acb2aabcb63f5c22d44e784a6e485fadbb69c0bb13b0049b597",
+  "notes": "Live banner readable fix: fully opaque background (no more channel graphics bleeding through), wider banner with roomy columns, circular channel icon on the left with the channel name beside it, EPG Now/Next in the middle, bitrate column, and a circular clock with time and date on the right."
 }
