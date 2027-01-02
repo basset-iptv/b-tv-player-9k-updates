@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "Update 80",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update80.apk",
-  "sha256": "0297e6bf2a103aa7fffc1ab44499e9ce16dd5454d4e8068a086f18394d63b752",
-  "notes": "Rollback to the last working Live panel (Update 75 code exactly, version bumped): LEFT-press channel-list crash persisted through Updates 76-79, so every layer added after Update 75 on that path (Nav76 navigation/norm cache, Themes77/78 watcher, Theme9 radius, blockCatFocus/bounds guards, classes6.dex changes) is removed. Verified: every APK entry identical to Update 75 except AndroidManifest version and signature files. Banner, logos/EPG, player and settings from Update 75 are kept; theme/nav improvements from 76-77 are sacrificed until re-added safely."
+  "versionCode": 162,
+  "versionName": "Update 81",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update81.apk",
+  "sha256": "4f1a3c2b14ce9349c54b7056f6c257abec7bb95c957d8537d68aaa4e1a7ce0a4",
+  "notes": "Favorites fix, minimal, on the working Update 80 base: a channel opened from Favorites now keeps Favorites as its playing category, so fullscreen channel up/down walks only the favorite channels instead of the whole original category, and returning to the list lands back on Favorites. The Favorites list itself already showed only favorites. One guarded block in play() only; nothing on the channel-list (LEFT) path was touched, and every APK entry except classes.dex, the version manifest and signature files is byte-identical to Update 80."
 }
