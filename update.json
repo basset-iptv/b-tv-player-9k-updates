@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "Update 79",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update79.apk",
-  "sha256": "7a13c9f6185871cb2ca6acc8e41fb19980bed48f21f63d13770af453540f9c53",
-  "notes": "LEFT-press crash root fix: pressing LEFT to show the channel list exited the app. The theme watcher (chrome/indicator/restyle/recovery on panel open, added Update 77) and Nav76.tune (duplicate category apply + list tuning in openPanel) are removed from that path; openPanel now only blocks the category-focus race and uses the original list logic. Themes use the pre-77 Theme9 colours. Bounds guards added for category index."
+  "versionCode": 161,
+  "versionName": "Update 80",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update80.apk",
+  "sha256": "0297e6bf2a103aa7fffc1ab44499e9ce16dd5454d4e8068a086f18394d63b752",
+  "notes": "Rollback to the last working Live panel (Update 75 code exactly, version bumped): LEFT-press channel-list crash persisted through Updates 76-79, so every layer added after Update 75 on that path (Nav76 navigation/norm cache, Themes77/78 watcher, Theme9 radius, blockCatFocus/bounds guards, classes6.dex changes) is removed. Verified: every APK entry identical to Update 75 except AndroidManifest version and signature files. Banner, logos/EPG, player and settings from Update 75 are kept; theme/nav improvements from 76-77 are sacrificed until re-added safely."
 }
