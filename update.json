@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "Update 77",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update77.apk",
-  "sha256": "4f8edc8db129778ec48e66d0cbe0009fa0ec3435c6f193c75de9a0bd396af210",
-  "notes": "Full themes: every theme now has its own icons, shapes, focus/navigation and display - Classic unchanged, Apple tvOS squircle glass + clock pill, Windows 11 acrylic squares + taskbar, Android TV Material You tonal circles, Ubuntu Yaru aubergine/orange tiles, dock bar and top panel. Also fixes the Live list not showing categories/channels (only the playing channel): the list recovers and re-applies the playing category automatically."
+  "versionCode": 159,
+  "versionName": "Update 78",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update78.apk",
+  "sha256": "559617b68fa1458eecf303387449aa81bae3ca6af0311dc60f02b962d7e3537c",
+  "notes": "Live crash fix: Update 77 crashed/exited when opening Live channels. The theme watcher is now light and safe - it no longer restyles Live list rows, restyles at most every few seconds, and the Live list recovery only fires for truly empty/hidden lists (max twice). Full themes from Update 77 are kept."
 }
