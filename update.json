@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "Update 73",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update73.apk",
-  "sha256": "aad9b440a9aa672462d0d21264c7f0ca7087de2af127b3963b302c4d9593471d",
-  "notes": "Free channels removed. Logo/EPG fallback from iptv-org data and the wider slimmer live banner are kept."
+  "versionCode": 155,
+  "versionName": "Update 74",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update74.apk",
+  "sha256": "b48a27393a3d449b919d81aa154bfb9436f9586193c036a916453a3004b48579",
+  "notes": "Live banner is now a full-width slim bottom strip like the reference photo. Startup ANR fix: logo/EPG enrichment for large playlists moved off the UI thread to a low-priority background thread."
 }
