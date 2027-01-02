@@ -1,7 +1,7 @@
 {
-  "versionCode": 152,
-  "versionName": "Update 71",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update71.apk",
-  "sha256": "aaf13ddc8d6b6acb2aabcb63f5c22d44e784a6e485fadbb69c0bb13b0049b597",
-  "notes": "Live banner readable fix: fully opaque background (no more channel graphics bleeding through), wider banner with roomy columns, circular channel icon on the left with the channel name beside it, EPG Now/Next in the middle, bitrate column, and a circular clock with time and date on the right."
+  "versionCode": 153,
+  "versionName": "Update 72",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update72.apk",
+  "sha256": "6cdd6c046c27cbc944dda0d4a8589aba0523bc70d3a0e9cd0bddadc347e34fea",
+  "notes": "Free channels: small ready iptv-org lists (Arabic, Egypt, Saudi Arabia, Sports, News) in Settings > Account > Free channels and Subscriptions; logo/EPG fallback from iptv-org data for channels missing logo/tvg-id or guide. Live banner wider and slimmer, hints row under the banner removed."
 }
