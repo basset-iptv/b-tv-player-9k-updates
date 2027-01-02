@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "Update 72",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update72.apk",
-  "sha256": "6cdd6c046c27cbc944dda0d4a8589aba0523bc70d3a0e9cd0bddadc347e34fea",
-  "notes": "Free channels: small ready iptv-org lists (Arabic, Egypt, Saudi Arabia, Sports, News) in Settings > Account > Free channels and Subscriptions; logo/EPG fallback from iptv-org data for channels missing logo/tvg-id or guide. Live banner wider and slimmer, hints row under the banner removed."
+  "versionCode": 154,
+  "versionName": "Update 73",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update73.apk",
+  "sha256": "aad9b440a9aa672462d0d21264c7f0ca7087de2af127b3963b302c4d9593471d",
+  "notes": "Free channels removed. Logo/EPG fallback from iptv-org data and the wider slimmer live banner are kept."
 }
