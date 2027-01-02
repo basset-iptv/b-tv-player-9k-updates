@@ -1,7 +1,7 @@
 {
-  "versionCode": 150,
-  "versionName": "Update 69",
-  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update69.apk",
-  "sha256": "a62adb069204a0331a4cff2dbc02891dd4aded76a352e38dea0f15d824d6a2e7",
-  "notes": "Back to Standard (ExoPlayer) as the live default with OpenTV-style settings: buffer min15/max60s start2.5s rebuffer5s, HTTP read timeout 30s, learned live offset per HLS channel (target only, starts 30s behind live, +5s per stall up to 60s). VLC still switchable in Settings > Playback > Live player engine."
+  "versionCode": 151,
+  "versionName": "Update 70",
+  "apkUrl": "https://github.com/basset-iptv/b-tv-player-9k-updates/releases/latest/download/btv-9k-update70.apk",
+  "sha256": "f8b4b2dd9561649e8f98f43115301af5a4ab878903568ab7610cfd86329fdaf0",
+  "notes": "Live channel banner like the reference photo: wide glass pill along the bottom with circular channel logo, channel name, clock/date, EPG Now/Next with progress, and a Bitrate block (Video Mb/s, Audio Kb/s) with a circular total gauge. Clock and bitrate update every second while the banner is shown."
 }
